@@ -4,7 +4,7 @@ import { useNavigate } from "react-router-dom";
 export default function Header() {
   const navigate = useNavigate();
   return (
-    <div className="relative bg-gradient-to-r from-orange-400/80 via-amber-500/80 to-orange-500/80 backdrop-blur-lg flex justify-between shadow-2xl">
+    <div className="relative bg-gradient-to-r from-orange-400/80 via-amber-500/80 to-orange-500/80 backdrop-blur-lg flex justify-between shadow-2xl ">
       {/* Overlay */}
       <div className="absolute inset-0 bg-black/10"></div>
 
