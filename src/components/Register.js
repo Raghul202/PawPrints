@@ -130,7 +130,7 @@ export default function Register() {
                 <i className="fa-solid fa-cat text-4xl text-white"></i>
               </div>
               <div className="bg-gradient-to-br from-purple-200 to-purple-300 h-24 rounded-2xl flex items-center justify-center shadow-lg">
-                <i className="fa-solid fa-rabbit text-4xl text-white"></i>
+                <i className="fa-solid fa-dove text-4xl text-white"></i>
               </div>
             </div>
           </div>

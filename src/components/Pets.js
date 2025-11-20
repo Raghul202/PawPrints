@@ -1,4 +1,7 @@
 import React from "react";
+import winner from '../img/winner.jpg'
+import wincat from "../img/wincat.jpg";
+import winrab from "../img/winrab.jpg";
 
 export default function Pets() {
   return (
@@ -13,7 +16,7 @@ export default function Pets() {
           {/* Pet Card 1 */}
           <div className="group bg-white rounded-3xl shadow-xl overflow-hidden w-80">
             <img
-              src="/mnt/data/A_high-resolution_digital_photograph_captures_a_go.png"
+              src={winner}
               alt="pet-tommy"
               className="w-full h-80 object-cover group-hover:scale-105 transition-all duration-300"
             />
@@ -36,7 +39,7 @@ export default function Pets() {
           {/* Pet Card 2 */}
           <div className="group bg-white rounded-3xl shadow-xl overflow-hidden w-80">
             <img
-              src="/mnt/data/A_high-resolution_digital_photograph_captures_a_go.png"
+              src={wincat}
               alt="pet-snowy"
               className="w-full h-80 object-cover group-hover:scale-105 transition-all duration-300"
             />
@@ -59,7 +62,7 @@ export default function Pets() {
           {/* Pet Card 3 */}
           <div className="group bg-white rounded-3xl shadow-xl overflow-hidden w-80">
             <img
-              src="/mnt/data/A_high-resolution_digital_photograph_captures_a_go.png"
+              src={winrab}
               alt="pet-coco"
               className="w-full h-80 object-cover group-hover:scale-105 transition-all duration-300"
             />
@@ -87,9 +90,9 @@ export default function Pets() {
           <div className="flex flex-col lg:flex-row items-center gap-8">
             <div className="w-full lg:w-1/2">
               <img
-                src="/mnt/data/A_high-resolution_digital_photograph_captures_a_go.png"
-                alt="full-profile-tommy"
-                className="w-full rounded-3xl h-96 object-cover shadow-2xl"
+                src={winner}
+                alt="winner"
+                className="w-full h-96 object-cover rounded-3xl shadow-2xl"
               />
             </div>
 

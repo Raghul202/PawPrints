@@ -1,4 +1,5 @@
 import React from "react";
+import gp from '../img/gp.jpg'
 
 export default function Contact() {
   return (
@@ -113,7 +114,7 @@ export default function Contact() {
                 <div>
                   <p className="text-gray-600 text-sm">Location</p>
                   <p className="text-gray-800 font-bold text-lg">
-                    Mumbai, India
+                    Erode, India
                   </p>
                 </div>
               </div>
@@ -122,9 +123,14 @@ export default function Contact() {
 
           {/* Image Box */}
           <div className="bg-white p-8 rounded-3xl shadow-xl text-center">
-            <div className="bg-gradient-to-br from-blue-200 to-purple-300 h-64 rounded-3xl flex items-center justify-center shadow-lg mb-4">
-              <i className="fa-solid fa-dog text-9xl text-white"></i>
+            <div className="bg-gradient-to-br from-blue-200 to-purple-300 h-64 rounded-3xl overflow-hidden shadow-lg mb-4">
+              <img
+                src={gp}
+                alt="banner"
+                className="h-full w-full object-cover rounded-3xl"
+              />
             </div>
+
             <p className="text-gray-600 italic">
               "We're always happy to help pet lovers!"
             </p>
@@ -156,8 +162,6 @@ export default function Contact() {
           </div>
         </div>
       </div>
-
-     
     </div>
   );
 }

@@ -6,7 +6,8 @@ import Pets from "./components/Pets";
 import Awards from "./components/Awards";
 import Contact from "./components/Contact";
 import Shop from "./components/Shop";
-import Register from "./Register";
+import Register from "./components/Register";
+
 
 function App() {
   return (
@@ -19,7 +20,8 @@ function App() {
         <Route path="/awards" element={<Awards />} />
         <Route path="/contact" element={<Contact />} />
         <Route path="/shop" element={<Shop />} />
-        <Route path="/register" element={<Register />} />
+        <Route path="/register" element={<Register/>}/>
+    
       </Routes>
 
       <Footer />

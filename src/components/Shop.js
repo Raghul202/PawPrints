@@ -1,4 +1,8 @@
 import React from "react";
+import richdog from "../img/richdog.jpg"
+import richcat from "../img/richcat.jpg"
+import richham from "../img/richham.jpg"
+import richdog1 from "../img/richdog1.jpg"
 
 export default function Shop() {
   return (
@@ -11,7 +15,7 @@ export default function Shop() {
         {/* Pet Item 1 */}
         <div className="group bg-white rounded-3xl shadow-xl overflow-hidden w-80">
           <img
-            src="/mnt/data/A_high-resolution_digital_photograph_captures_a_go.png"
+            src={richdog}
             alt="pet-buddy"
             className="w-full h-80 object-cover group-hover:scale-105 transition-all duration-300"
           />
@@ -30,7 +34,7 @@ export default function Shop() {
         {/* Pet Item 2 */}
         <div className="group bg-white rounded-3xl shadow-xl overflow-hidden w-80">
           <img
-            src="/mnt/data/A_high-resolution_digital_photograph_captures_a_go.png"
+            src={richcat}
             alt="pet-luna"
             className="w-full h-80 object-cover group-hover:scale-105 transition-all duration-300"
           />
@@ -47,7 +51,7 @@ export default function Shop() {
         {/* Pet Item 3 */}
         <div className="group bg-white rounded-3xl shadow-xl overflow-hidden w-80">
           <img
-            src="/mnt/data/A_high-resolution_digital_photograph_captures_a_go.png"
+            src={richham}
             alt="pet-milo"
             className="w-full h-80 object-cover group-hover:scale-105 transition-all duration-300"
           />
@@ -66,7 +70,7 @@ export default function Shop() {
         {/* Pet Item 4 */}
         <div className="group bg-white rounded-3xl shadow-xl overflow-hidden w-80">
           <img
-            src="/mnt/data/A_high-resolution_digital_photograph_captures_a_go.png"
+            src={richdog1}
             alt="pet-oreo"
             className="w-full h-80 object-cover group-hover:scale-105 transition-all duration-300"
           />

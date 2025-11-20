@@ -1,4 +1,8 @@
 import React from "react";
+import winner from "../img/winner.jpg";
+import windog from "../img/windog.jpg";
+import wincat from "../img/wincat.jpg";
+import winrab from "../img/winrab.jpg";
 
 export default function Awards() {
   return (
@@ -13,8 +17,12 @@ export default function Awards() {
       <div className="bg-yellow-200 max-w-xl mx-auto p-6 rounded-3xl shadow-lg text-center mb-12">
         <h2 className="text-3xl font-bold mb-3">Overall Winner</h2>
 
-        <div className="bg-white w-64 h-64 mx-auto rounded-2xl flex items-center justify-center shadow-lg mb-4">
-          <i className="fa-solid fa-dog text-8xl text-gray-400"></i>
+        <div className="bg-white w-64 h-64 mx-auto rounded-2xl overflow-hidden shadow-lg mb-4">
+          <img
+            src={winner}
+            className="w-full h-full object-cover rounded-2xl"
+            alt="winner"
+          />
         </div>
 
         <h3 className="text-2xl font-bold">Bruno (Dog)</h3>
@@ -64,22 +72,22 @@ export default function Awards() {
         <h2 className="text-3xl font-bold text-center mb-6">Runner-ups ⭐</h2>
         <div className="flex justify-center gap-10 flex-wrap">
           <div className="text-center">
-            <div className="bg-pink-300 w-28 h-28 rounded-3xl flex items-center justify-center shadow-lg">
-              <i className="fa-solid fa-cat text-5xl text-white"></i>
+            <div className="bg-pink-300 w-28 h-28 rounded-3xl overflow-hidden shadow-lg">
+              <img src={wincat} className="w-full h-full object-cover" />
             </div>
             <p className="font-bold mt-3">Snowy (Cat)</p>
           </div>
 
           <div className="text-center">
-            <div className="bg-purple-300 w-28 h-28 rounded-3xl flex items-center justify-center shadow-lg">
-              <i className="fa-solid fa-paw text-5xl text-white"></i>
+            <div className="bg-purple-300 w-28 h-28 rounded-3xl overflow-hidden shadow-lg">
+              <img src={winrab} className="w-full h-full object-cover" />
             </div>
             <p className="font-bold mt-3">Momo (Rabbit)</p>
           </div>
 
           <div className="text-center">
-            <div className="bg-blue-300 w-28 h-28 rounded-3xl flex items-center justify-center shadow-lg">
-              <i className="fa-solid fa-dog text-5xl text-white"></i>
+            <div className="bg-blue-300 w-28 h-28 rounded-3xl overflow-hidden shadow-lg">
+              <img src={windog} className="w-full h-full object-cover" />
             </div>
             <p className="font-bold mt-3">Tommy (Dog)</p>
           </div>
