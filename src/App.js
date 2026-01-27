@@ -7,6 +7,9 @@ import Awards from "./components/Awards";
 import Contact from "./components/Contact";
 import Shop from "./components/Shop";
 import Register from "./components/Register";
+import List from "./components/list";
+import List1 from "./components/list1";
+import Detail from "./components/details";
 
 
 function App() {
@@ -20,13 +23,16 @@ function App() {
         <Route path="/awards" element={<Awards />} />
         <Route path="/contact" element={<Contact />} />
         <Route path="/shop" element={<Shop />} />
-        <Route path="/register" element={<Register/>}/>
-    
+        <Route path="/register" element={<Register />} />
+        <Route path="/list" element={<List />}></Route>
+        <Route path="/list1" element={<List1 />}></Route>
+        <Route path="/list/:name" element={<Detail />} />
+        
       </Routes>
 
       <Footer />
     </div>
   );
 }
-
+x
 export default App;

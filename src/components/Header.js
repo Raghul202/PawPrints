@@ -5,7 +5,7 @@ export default function Header() {
   const navigate = useNavigate();
   return (
     <div className="relative bg-gradient-to-r from-orange-400/80 via-amber-500/80 to-orange-500/80 backdrop-blur-lg flex justify-between shadow-2xl ">
-      {/* Overlay */}
+    
       <div className="absolute inset-0 bg-black/10"></div>
 
       <h1 className="relative flex justify-start items-center p-5 text-white font-extrabold text-2xl drop-shadow-xl">
@@ -36,7 +36,7 @@ export default function Header() {
           Pets
         </li>
 
-        {/* Shop — NEW pink theme */}
+      
         <li
           className="px-6 py-3 rounded-xl cursor-pointer 
     bg-gradient-to-r from-pink-500 to-rose-600
@@ -48,7 +48,7 @@ export default function Header() {
           Shop
         </li>
 
-        {/* Awards — NEW violet theme */}
+       
         <li
           className="px-6 py-3 rounded-xl cursor-pointer 
     bg-gradient-to-r from-purple-500 to-violet-600
@@ -71,7 +71,6 @@ export default function Header() {
           Register
         </li>
 
-        {/* Contact — NEW Orange-red gradient */}
         <li
           className="px-6 py-3 rounded-xl cursor-pointer 
     bg-gradient-to-r from-red-500 to-orange-500
