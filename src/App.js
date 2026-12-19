@@ -34,8 +34,4 @@ function App() {
     </div>
   );
 }
-<<<<<<< HEAD
-x
-=======
->>>>>>> d85c5bf (Make pet shop responsive)
 export default App;

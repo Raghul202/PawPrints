@@ -9,27 +9,16 @@ export default function Home () {
     const navigate = useNavigate();
   return (
     <div className="min-h-screen bg-gradient-to-b from-orange-50 to-amber-50">
-<<<<<<< HEAD
-      <div className="bg-gradient-to-r from-orange-400 to-amber-400 mx-5 my-5 flex rounded-3xl shadow-2xl overflow-hidden">
-        <div className="flex flex-1 items-center p-8 lg:p-12">
-          <div>
-            <h1 className="text-4xl lg:text-5xl font-bold text-white mb-4">
-=======
       <div className="bg-gradient-to-r from-orange-400 to-amber-400 mx-3 sm:mx-5 my-4 sm:my-5 flex flex-col md:flex-row rounded-3xl shadow-2xl overflow-hidden">
         <div className="flex flex-1 items-center p-6 sm:p-8 lg:p-12">
           <div>
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-4">
->>>>>>> d85c5bf (Make pet shop responsive)
               Welcome to PawPrints!
             </h1>
             <h3 className="text-lg lg:text-xl text-white/90 max-w-md mt-5">
               Discover the cutest pets and vote for your favorite!
             </h3>
-<<<<<<< HEAD
-            <div className="flex justify-center gap-4 mt-8">
-=======
             <div className="flex flex-wrap justify-start gap-3 sm:gap-4 mt-8">
->>>>>>> d85c5bf (Make pet shop responsive)
               <button
                 className="px-6 py-3 bg-blue-600 hover:bg-blue-700 text-white font-semibold rounded-xl shadow-lg transition-all duration-300 hover:scale-105"
                 onClick={() => navigate("Shop")}
@@ -46,29 +35,17 @@ export default function Home () {
           </div>
         </div>
 
-<<<<<<< HEAD
-        <div className="flex-1 flex justify-end items-center">
-          <img
-            src={bannerbg}
-            alt="banner"
-            className="drop-shadow-2xl max-h-96 object-contain"
-=======
         <div className="flex-1 flex justify-center md:justify-end items-center px-4">
           <img
             src={bannerbg}
             alt="banner"
             className="drop-shadow-2xl max-h-64 sm:max-h-80 lg:max-h-96 w-full object-contain"
->>>>>>> d85c5bf (Make pet shop responsive)
           />
         </div>
       </div>
 
       <div className="flex flex-wrap justify-evenly gap-8 mt-16 px-5">
-<<<<<<< HEAD
-        <div className="text-center bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-2 min-w-[250px]">
-=======
         <div className="text-center bg-white p-6 sm:p-8 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-2 w-full max-w-sm">
->>>>>>> d85c5bf (Make pet shop responsive)
           <div className="bg-orange-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
             <i
               className="fa-solid fa-paw text-5xl"
@@ -79,11 +56,7 @@ export default function Home () {
           <h3 className="text-gray-600">Explore all pets</h3>
         </div>
 
-<<<<<<< HEAD
-        <div className="text-center bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-2 min-w-[250px]">
-=======
         <div className="text-center bg-white p-6 sm:p-8 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-2 w-full max-w-sm">
->>>>>>> d85c5bf (Make pet shop responsive)
           <div className="bg-yellow-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
             <i
               className="fa-solid fa-trophy text-5xl"
@@ -94,11 +67,7 @@ export default function Home () {
           <h3 className="text-gray-600">See winners</h3>
         </div>
 
-<<<<<<< HEAD
-        <div className="text-center bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-2 min-w-[250px]">
-=======
         <div className="text-center bg-white p-6 sm:p-8 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-2 w-full max-w-sm">
->>>>>>> d85c5bf (Make pet shop responsive)
           <div className="bg-amber-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
             <i
               className="fa-solid fa-feather text-5xl"
@@ -119,11 +88,7 @@ export default function Home () {
             <img
               src={dog}
               alt="banner"
-<<<<<<< HEAD
-              className="drop-shadow-2xl rounded-t-3xl w-80 h-80 object-cover shadow-xl group-hover:shadow-2xl transition-all duration-300 group-hover:scale-105"
-=======
               className="drop-shadow-2xl rounded-t-3xl w-full max-w-xs h-72 sm:h-80 object-cover shadow-xl group-hover:shadow-2xl transition-all duration-300 group-hover:scale-105"
->>>>>>> d85c5bf (Make pet shop responsive)
             />
             <h1 className="text-3xl font-bold text-gray-800 m-5">Tommy</h1>
           </div>
@@ -131,34 +96,22 @@ export default function Home () {
             <img
               src={cat}
               alt="maincat"
-<<<<<<< HEAD
-              className="drop-shadow-2xl rounded-t-3xl w-80 h-80 object-cover shadow-xl group-hover:shadow-2xl transition-all duration-300 group-hover:scale-105"
-=======
               className="drop-shadow-2xl rounded-t-3xl w-full max-w-xs h-72 sm:h-80 object-cover shadow-xl group-hover:shadow-2xl transition-all duration-300 group-hover:scale-105"
->>>>>>> d85c5bf (Make pet shop responsive)
             />
             <h1 className="text-3xl font-bold text-gray-800 m-5">Snowy</h1>
           </div>
           <div className="group">
             <img
               src={rab}
-<<<<<<< HEAD
-              className="drop-shadow-2xl rounded-t-3xl w-80 h-80 object-cover shadow-xl group-hover:shadow-2xl transition-all duration-300 group-hover:scale-105"
-=======
               alt="Coco the rabbit"
               className="drop-shadow-2xl rounded-t-3xl w-full max-w-xs h-72 sm:h-80 object-cover shadow-xl group-hover:shadow-2xl transition-all duration-300 group-hover:scale-105"
->>>>>>> d85c5bf (Make pet shop responsive)
             />
             <h1 className="text-3xl font-bold text-gray-800 m-5">Coco</h1>
           </div>
         </div>
         <div className="flex justify-center mb-12">
           <button
-<<<<<<< HEAD
-            className="text-2xl lg:text-3xl bg-gradient-to-r from-amber-600 to-orange-600 hover:from-amber-700 hover:to-orange-700 text-white font-bold px-10 py-5 rounded-2xl shadow-xl transition-all duration-300 hover:scale-105"
-=======
             className="text-xl sm:text-2xl lg:text-3xl bg-gradient-to-r from-amber-600 to-orange-600 hover:from-amber-700 hover:to-orange-700 text-white font-bold px-6 sm:px-10 py-4 sm:py-5 rounded-2xl shadow-xl transition-all duration-300 hover:scale-105"
->>>>>>> d85c5bf (Make pet shop responsive)
             onClick={() => navigate("Pets")}
           >
             See all post <i className="fa-solid fa-arrow-right ml-2"></i>
@@ -213,11 +166,7 @@ export default function Home () {
         </div>
       </div>
 
-<<<<<<< HEAD
-      <div className="flex justify-center gap-6 pb-20">
-=======
       <div className="flex flex-wrap justify-center gap-3 sm:gap-6 px-4 pb-20">
->>>>>>> d85c5bf (Make pet shop responsive)
         <button
           className="px-8 py-4 bg-blue-600 hover:bg-blue-700 text-white text-xl font-semibold rounded-xl shadow-lg transition-all duration-300 hover:scale-105"
           onClick={() => navigate("Shop")}

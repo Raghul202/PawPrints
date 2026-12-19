@@ -73,33 +73,21 @@ export default function Awards() {
         <div className="flex justify-center gap-10 flex-wrap">
           <div className="text-center">
             <div className="bg-pink-300 w-28 h-28 rounded-3xl overflow-hidden shadow-lg">
-<<<<<<< HEAD
-              <img src={wincat} className="w-full h-full object-cover" />
-=======
               <img src={wincat} alt="Snowy the cat" className="w-full h-full object-cover" />
->>>>>>> d85c5bf (Make pet shop responsive)
             </div>
             <p className="font-bold mt-3">Snowy (Cat)</p>
           </div>
 
           <div className="text-center">
             <div className="bg-purple-300 w-28 h-28 rounded-3xl overflow-hidden shadow-lg">
-<<<<<<< HEAD
-              <img src={winrab} className="w-full h-full object-cover" />
-=======
               <img src={winrab} alt="Momo the rabbit" className="w-full h-full object-cover" />
->>>>>>> d85c5bf (Make pet shop responsive)
             </div>
             <p className="font-bold mt-3">Momo (Rabbit)</p>
           </div>
 
           <div className="text-center">
             <div className="bg-blue-300 w-28 h-28 rounded-3xl overflow-hidden shadow-lg">
-<<<<<<< HEAD
-              <img src={windog} className="w-full h-full object-cover" />
-=======
               <img src={windog} alt="Tommy the dog" className="w-full h-full object-cover" />
->>>>>>> d85c5bf (Make pet shop responsive)
             </div>
             <p className="font-bold mt-3">Tommy (Dog)</p>
           </div>

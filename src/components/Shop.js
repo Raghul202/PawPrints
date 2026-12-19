@@ -6,16 +6,6 @@ import richdog1 from "../img/richdog1.jpg"
 
 export default function Shop() {
   return (
-<<<<<<< HEAD
-    <section id="petshop" className="p-6">
-      <h2 className="text-4xl font-bold text-center text-amber-700 mb-10">
-        Adopt Your New Best Friend
-      </h2>
-
-      <div className="flex flex-wrap justify-evenly gap-8 text-center">
-        {/* Pet Item 1 */}
-        <div className="group bg-white rounded-3xl shadow-xl overflow-hidden w-80">
-=======
     <section id="petshop" className="min-h-screen bg-gradient-to-b from-orange-50 to-amber-50 px-4 py-8 sm:p-6">
       <h2 className="text-3xl sm:text-4xl font-bold text-center text-amber-700 mb-8 sm:mb-10">
         Adopt Your New Best Friend
@@ -24,7 +14,6 @@ export default function Shop() {
       <div className="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6 lg:gap-8 text-center">
         {/* Pet Item 1 */}
         <div className="group bg-white rounded-3xl shadow-xl overflow-hidden w-full max-w-sm mx-auto">
->>>>>>> d85c5bf (Make pet shop responsive)
           <img
             src={richdog}
             alt="pet-buddy"
@@ -43,11 +32,7 @@ export default function Shop() {
         </div>
 
         {/* Pet Item 2 */}
-<<<<<<< HEAD
-        <div className="group bg-white rounded-3xl shadow-xl overflow-hidden w-80">
-=======
         <div className="group bg-white rounded-3xl shadow-xl overflow-hidden w-full max-w-sm mx-auto">
->>>>>>> d85c5bf (Make pet shop responsive)
           <img
             src={richcat}
             alt="pet-luna"
@@ -64,11 +49,7 @@ export default function Shop() {
         </div>
 
         {/* Pet Item 3 */}
-<<<<<<< HEAD
-        <div className="group bg-white rounded-3xl shadow-xl overflow-hidden w-80">
-=======
         <div className="group bg-white rounded-3xl shadow-xl overflow-hidden w-full max-w-sm mx-auto">
->>>>>>> d85c5bf (Make pet shop responsive)
           <img
             src={richham}
             alt="pet-milo"
@@ -87,11 +68,7 @@ export default function Shop() {
         </div>
 
         {/* Pet Item 4 */}
-<<<<<<< HEAD
-        <div className="group bg-white rounded-3xl shadow-xl overflow-hidden w-80">
-=======
         <div className="group bg-white rounded-3xl shadow-xl overflow-hidden w-full max-w-sm mx-auto">
->>>>>>> d85c5bf (Make pet shop responsive)
           <img
             src={richdog1}
             alt="pet-oreo"

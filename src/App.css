@@ -1,10 +1,4 @@
 
-<<<<<<< HEAD
-body{
- font-family: "Kranky", serif;
-  font-weight: 400;
-  font-style: normal;
-=======
 * {
   box-sizing: border-box;
 }
@@ -41,7 +35,6 @@ textarea {
   h2.text-4xl {
     overflow-wrap: anywhere;
   }
->>>>>>> d85c5bf (Make pet shop responsive)
 }
 
 
