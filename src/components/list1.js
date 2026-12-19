@@ -12,7 +12,11 @@ export default function List1() {
   };
 
   return (
+<<<<<<< HEAD
     <div className="bg-white shadow-xl rounded-2xl p-6 m-6 w-80 mx-auto text-center">
+=======
+    <div className="bg-white shadow-xl rounded-2xl p-6 m-4 sm:m-6 w-[calc(100%-2rem)] max-w-sm mx-auto text-center">
+>>>>>>> d85c5bf (Make pet shop responsive)
       <h1 className="text-2xl font-bold text-orange-600 mb-">{pet.name}</h1>
 
       <div className="space-y-1 text-gray-700 text-lg">

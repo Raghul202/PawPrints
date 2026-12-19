@@ -12,9 +12,15 @@ export default function Pets() {
           Featured Pets
         </h2>
 
+<<<<<<< HEAD
         <div className="flex flex-wrap justify-evenly gap-8 p-6 text-center">
           {/* Pet Card 1 */}
           <div className="group bg-white rounded-3xl shadow-xl overflow-hidden w-80">
+=======
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 p-2 sm:p-6 text-center">
+          {/* Pet Card 1 */}
+          <div className="group bg-white rounded-3xl shadow-xl overflow-hidden w-full max-w-sm mx-auto">
+>>>>>>> d85c5bf (Make pet shop responsive)
             <img
               src={winner}
               alt="pet-tommy"
@@ -37,7 +43,11 @@ export default function Pets() {
           </div>
 
           {/* Pet Card 2 */}
+<<<<<<< HEAD
           <div className="group bg-white rounded-3xl shadow-xl overflow-hidden w-80">
+=======
+          <div className="group bg-white rounded-3xl shadow-xl overflow-hidden w-full max-w-sm mx-auto">
+>>>>>>> d85c5bf (Make pet shop responsive)
             <img
               src={wincat}
               alt="pet-snowy"
@@ -60,7 +70,11 @@ export default function Pets() {
           </div>
 
           {/* Pet Card 3 */}
+<<<<<<< HEAD
           <div className="group bg-white rounded-3xl shadow-xl overflow-hidden w-80">
+=======
+          <div className="group bg-white rounded-3xl shadow-xl overflow-hidden w-full max-w-sm mx-auto">
+>>>>>>> d85c5bf (Make pet shop responsive)
             <img
               src={winrab}
               alt="pet-coco"
@@ -86,13 +100,21 @@ export default function Pets() {
 
       {/* FULL PROFILE (Option B) */}
       <section className="max-w-4xl mx-auto mt-16 px-5">
+<<<<<<< HEAD
         <div className="bg-white p-10 rounded-3xl shadow-xl">
+=======
+        <div className="bg-white p-5 sm:p-8 lg:p-10 rounded-3xl shadow-xl">
+>>>>>>> d85c5bf (Make pet shop responsive)
           <div className="flex flex-col lg:flex-row items-center gap-8">
             <div className="w-full lg:w-1/2">
               <img
                 src={winner}
                 alt="winner"
+<<<<<<< HEAD
                 className="w-full h-96 object-cover rounded-3xl shadow-2xl"
+=======
+                className="w-full h-64 sm:h-80 lg:h-96 object-cover rounded-3xl shadow-2xl"
+>>>>>>> d85c5bf (Make pet shop responsive)
               />
             </div>
 
@@ -126,7 +148,11 @@ export default function Pets() {
                 </div>
               </div>
 
+<<<<<<< HEAD
               <div className="mt-6 flex gap-4">
+=======
+              <div className="mt-6 flex flex-col sm:flex-row gap-3 sm:gap-4">
+>>>>>>> d85c5bf (Make pet shop responsive)
                 <button className="flex-1 px-6 py-3 bg-gradient-to-r from-amber-600 to-orange-600 text-white rounded-xl font-bold shadow-lg">
                   Vote
                 </button>
